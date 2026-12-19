@@ -56,12 +56,15 @@
 ## 📊 GitHub Stats:
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=seam57&show_icons=true&theme=tokyonight&hide_border=true&hide_rank=true&hide=contribs,issues&custom_title=My%20GitHub%20Numbers" alt="Stats"/>
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=seam57&layout=donut&theme=tokyonight&hide_border=true&langs_count=6&custom_title=Most%20Used%20Languages" alt="Most used languages"/>
+  <img width="600" src="https://github-readme-stats.vercel.app/api?username=seam57&show_icons=true&theme=tokyonight&hide_border=true&hide_rank=true&hide=contribs,issues&custom_title=My%20GitHub%20Numbers&card_width=600&line_height=34" alt="Stats"/>
+</p>
+
+<p align="center">
+  <img width="600" src="https://github-readme-stats.vercel.app/api/top-langs/?username=seam57&layout=donut&theme=tokyonight&hide_border=true&langs_count=6&custom_title=Most%20Used%20Languages&card_width=600" alt="Most used languages"/>
 </p>
 
 ### 📈 My Contribution Graph
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=seam57&theme=tokyo-night&hide_border=true&area=true&custom_title=My%20Contribution%20Graph" alt="Activity graph" width="95%"/>
+  <img width="95%" src="https://ghchart.rshah.org/36BCF7/seam57" alt="Contribution graph"/>
 </p>
