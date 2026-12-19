@@ -7,10 +7,6 @@
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=seam57&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views"/>
-</p>
-
-<p align="center">
   <img src="developer.jpg" width="320" alt="Developer"/>
 </p>
 
@@ -19,15 +15,16 @@
 - 🔭 I'm currently learning **Django, PostgreSQL & Power BI**
 - 🌱 I work with **Python, JavaScript & SQL**
 - 📊 Ask me about **Data analysis & Dashboards**
+- 🌐 My portfolio: [seam-ahmed.vercel.app](https://seam-ahmed.vercel.app/)
 - 📫 How to reach me: [seamahmed718@gmail.com](mailto:seamahmed718@gmail.com)
 - ⚡ Fun fact: **I turn coffee into code ☕**
 
 ## 🤝 Connect with me:
 
 <p align="center">
+  <a href="https://seam-ahmed.vercel.app/"><img src="https://img.shields.io/badge/PORTFOLIO-0f2027?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
   <a href="https://www.linkedin.com/in/md-seam-ahmed/"><img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="mailto:seamahmed718@gmail.com"><img src="https://img.shields.io/badge/GMAIL-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/></a>
-  <a href="https://github.com/seam57"><img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
 </p>
 
 ## 🛠️ Languages and Tools:
@@ -43,13 +40,25 @@
   <img src="https://img.shields.io/badge/PowerPoint-B7472A?style=for-the-badge&logo=microsoftpowerpoint&logoColor=white" alt="PowerPoint"/>
 </p>
 
-## 📊 GitHub Stats:
+## 🚀 My Projects:
 
 <p align="center">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=seam57&show_icons=true&theme=tokyonight&hide_border=true" alt="Stats"/>
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=seam57&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages"/>
+  <a href="https://github.com/seam57/Real-time-currency-converter"><img src="https://github-readme-stats.vercel.app/api/pin/?username=seam57&repo=Real-time-currency-converter&theme=tokyonight&hide_border=true" alt="Currency Converter"/></a>
+  <a href="https://github.com/seam57/qr_code"><img src="https://github-readme-stats.vercel.app/api/pin/?username=seam57&repo=qr_code&theme=tokyonight&hide_border=true" alt="QR Code"/></a>
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=seam57&theme=tokyonight&hide_border=true" alt="Streak"/>
+  <a href="https://github.com/seam57/SQAT_SUMMIT"><img src="https://github-readme-stats.vercel.app/api/pin/?username=seam57&repo=SQAT_SUMMIT&theme=tokyonight&hide_border=true" alt="SQAT Summit"/></a>
+  <a href="https://github.com/seam57/web-portfolio"><img src="https://github-readme-stats.vercel.app/api/pin/?username=seam57&repo=web-portfolio&theme=tokyonight&hide_border=true" alt="Web Portfolio"/></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/seam57?tab=repositories">👉 See all repositories</a>
+</p>
+
+## 📊 GitHub Stats:
+
+<p align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=seam57&show_icons=true&theme=tokyonight&hide_border=true&hide_rank=true&hide=contribs,issues&custom_title=My%20GitHub%20Numbers" alt="Stats"/>
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=seam57&layout=compact&theme=tokyonight&hide_border=true&langs_count=5&custom_title=Languages%20I%20Use" alt="Top languages"/>
 </p>
