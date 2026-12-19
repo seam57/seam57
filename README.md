@@ -1,6 +1,6 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Md%20Seam%20Ahmed&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Developer%20%26%20Data%20Enthusiast&descAlignY=58&descSize=20" width="100%"/>
 
-<h1 align="center">Hi <img src="https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" width="30px"> I'm Seam</h1>
+<h1 align="center">Hi 👋, I'm Seam</h1>
 
 <h3 align="center">A Python developer & data enthusiast from Bangladesh 🇧🇩</h3>
 
@@ -25,7 +25,7 @@
 </td>
 <td width="40%" align="center">
 
-<img src="https://raw.githubusercontent.com/ABSphreak/ABSphreak/master/gifs/Hi.gif" width="100%"/>
+<img src="developer.jpg" width="100%"/>
 
 </td>
 </tr>
