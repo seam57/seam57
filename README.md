@@ -1,8 +1,4 @@
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=12,20,30&height=180&section=header&text=Md%20Seam%20Ahmed&fontSize=48&fontColor=ffffff&desc=Developer%20and%20Data%20Enthusiast&descSize=20" width="100%" alt="Md Seam Ahmed"/>
-</p>
-
-<h1 align="center">Hi 👋, I'm Seam</h1>
+<h1 align="center">Hi 👋, I'm Md Seam Ahmed</h1>
 
 <h3 align="center">A Python developer & data enthusiast from Bangladesh 🇧🇩</h3>
 
