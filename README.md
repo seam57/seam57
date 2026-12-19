@@ -42,15 +42,12 @@
 
 ## 🚀 My Projects:
 
-<p align="center">
-  <a href="https://github.com/seam57/Real-time-currency-converter"><img src="https://github-readme-stats.vercel.app/api/pin/?username=seam57&repo=Real-time-currency-converter&theme=tokyonight&hide_border=true" alt="Currency Converter"/></a>
-  <a href="https://github.com/seam57/qr_code"><img src="https://github-readme-stats.vercel.app/api/pin/?username=seam57&repo=qr_code&theme=tokyonight&hide_border=true" alt="QR Code"/></a>
-</p>
-
-<p align="center">
-  <a href="https://github.com/seam57/SQAT_SUMMIT"><img src="https://github-readme-stats.vercel.app/api/pin/?username=seam57&repo=SQAT_SUMMIT&theme=tokyonight&hide_border=true" alt="SQAT Summit"/></a>
-  <a href="https://github.com/seam57/web-portfolio"><img src="https://github-readme-stats.vercel.app/api/pin/?username=seam57&repo=web-portfolio&theme=tokyonight&hide_border=true" alt="Web Portfolio"/></a>
-</p>
+| Project | What it does | Built with |
+|:--------|:-------------|:-----------|
+| [**Real-time Currency Converter**](https://github.com/seam57/Real-time-currency-converter) | Convert currencies with live exchange rates | ![HTML](https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white) ![CSS](https://img.shields.io/badge/CSS-1572B6?style=flat-square&logo=css3&logoColor=white) |
+| [**QR Code Generator**](https://github.com/seam57/qr_code) | Generate QR codes from text or links | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) |
+| [**SQAT Summit**](https://github.com/seam57/SQAT_SUMMIT) | Event website for SQAT Summit | ![HTML](https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white) |
+| [**Web Portfolio**](https://github.com/seam57/web-portfolio) | My personal portfolio website | ![HTML](https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white) |
 
 <p align="center">
   <a href="https://github.com/seam57?tab=repositories">👉 See all repositories</a>
@@ -60,5 +57,11 @@
 
 <p align="center">
   <img height="170" src="https://github-readme-stats.vercel.app/api?username=seam57&show_icons=true&theme=tokyonight&hide_border=true&hide_rank=true&hide=contribs,issues&custom_title=My%20GitHub%20Numbers" alt="Stats"/>
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=seam57&layout=compact&theme=tokyonight&hide_border=true&langs_count=5&custom_title=Languages%20I%20Use" alt="Top languages"/>
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=seam57&layout=donut&theme=tokyonight&hide_border=true&langs_count=6&custom_title=Most%20Used%20Languages" alt="Most used languages"/>
+</p>
+
+### 📈 My Contribution Graph
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=seam57&theme=tokyo-night&hide_border=true&area=true&custom_title=My%20Contribution%20Graph" alt="Activity graph" width="95%"/>
 </p>
